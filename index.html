@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201052">
+  <meta name="description" content="Shiftly connects businesses in Jordan with people looking for flexible, local shifts. See how posting, matching and attendance work.">
+  <meta property="og:title" content="Shiftly — Make the shift.">
+  <meta property="og:description" content="Flexible staffing for businesses and local shift work in Jordan.">
+  <meta property="og:image" content="https://shiftlyteam.com/shiftly-icon.png">
+  <link rel="canonical" href="https://shiftlyteam.com/">
+  <link rel="icon" href="shiftly-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <title>Shiftly — Make the shift.</title>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="Shiftly home"><img src="shiftly-icon.png" width="35" height="35" alt="">Shiftly<span>.</span></a>
+    <nav aria-label="Main"><a href="#how" data-t="navHow">How it works</a><a class="nav-demo" href="#demo" data-t="navDemo">Try the demo</a><button type="button" id="language" lang="ar" aria-label="عرض الموقع بالعربية">العربية</button></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow"><span></span><b data-t="market">FLEXIBLE STAFFING · JORDAN</b></p>
+        <h1 id="hero-title"><span data-t="hero1">Make the</span><br><em data-t="hero2">shift.</em></h1>
+        <p class="lead" data-t="lead">Shiftly connects businesses that need extra hands with people looking for flexible, local work.</p>
+        <a class="cta" href="#demo" data-t="heroCta">Walk through a shift</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="site-signal"><i></i><span data-t="sceneCity">Amman, Jordan</span><b>JO</b></div>
+        <svg viewBox="0 0 460 365" preserveAspectRatio="xMidYMid slice">
+          <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a397f4" stroke-opacity=".19"/></pattern></defs>
+          <path fill="url(#grid)" d="M0 0h460v365H0z"/>
+          <g fill="none" stroke="#a197e8" stroke-width="2" stroke-opacity=".42">
+            <path d="M-5 85l109 16 62-34L276 98l100-35 90-2M-8 255l90-28 53 34 95-15 63 47 167-13M35 0l31 103-6 62 22 62-12 105 22 35M195-10l-29 77-7 93-24 101 61 115M294 0l-18 98 39 89-22 106 28 78M412 0l-36 63 17 76-31 56 23 92 35 88"/>
+            <path d="M-4 181l64-16 99-5 71 16 85 11 47 8 102-27M109 101l-15 58 19 89M212 82l18 94v70m85-59 78-48 69-14"/>
+          </g>
+          <circle cx="247" cy="160" r="96" fill="#8d68ff" fill-opacity=".14" stroke="#b6a4ff" stroke-dasharray="4 6"/>
+          <circle cx="247" cy="160" r="67" fill="#bfa5ff" fill-opacity=".15" stroke="#bbaaff"/>
+          <circle cx="247" cy="160" r="19" fill="#d3fa79" fill-opacity=".2"/><circle cx="247" cy="160" r="8" fill="#d3fa79" stroke="#fff" stroke-width="2"/>
+          <circle cx="132" cy="101" r="5" fill="#b7a5ff"/><circle cx="373" cy="215" r="5" fill="#b7a5ff"/>
+        </svg>
+        <div class="shift-card"><span class="slot-icon">S</span><div><small data-t="sceneTag">EXAMPLE SHIFT</small><strong data-t="sceneRole">Café floor support</strong><span data-t="sceneWhen">Amman · 4 hours</span></div><span class="chip" data-t="sceneChip">Nearby</span></div>
+        <span class="map-caption" data-t="sceneCaption">Illustrative view · not live GPS</span>
+      </div>
+    </section>
+    <section id="how" class="section wrap">
+      <p class="kicker" data-t="howK">THE WORKFLOW</p>
+      <h2 data-t="howTitle">From open shift to checked in.</h2>
+      <ol class="process">
+        <li><span>01</span><h3 data-t="post">Post the shift</h3><p data-t="postBody">A business sets the role, hours and worksite, so people know what they’re applying for.</p></li>
+        <li><span>02</span><h3 data-t="match">Find nearby work</h3><p data-t="matchBody">Workers see locations and shift details, apply for a fit, and check who selected them.</p></li>
+        <li><span>03</span><h3 data-t="check">Verify attendance</h3><p data-t="checkBody">At the site, a location check supports clock-in and clock-out. The team can review exceptions.</p></li>
+      </ol>
+    </section>
+    <section id="demo" class="demo-wrap">
+      <div class="section wrap demo">
+        <div><p class="kicker" data-t="demoK">THE PRODUCT IN 60 SECONDS</p><h2 data-t="demoTitle">Three views. One shift.</h2><p class="demo-intro" data-t="demoIntro">Try the same café shift from each side. This walkthrough uses sample data and doesn’t ask for your location.</p>
+          <div class="switch" role="group" aria-label="Choose a demo perspective" id="demo-switch">
+            <button type="button" data-view="business" data-t="business" aria-pressed="true">Business</button>
+            <button type="button" data-view="worker" data-t="worker" aria-pressed="false">Worker</button>
+            <button type="button" data-view="operations" data-t="operations" aria-pressed="false">Operations</button>
+          </div>
+        </div>
+        <article class="demo-card" aria-live="polite">
+          <p class="demo-label" data-t="sample">ILLUSTRATIVE DATA</p>
+          <h3 id="demo-heading">Post a shift for your team</h3>
+          <p id="demo-body">Set the role, time, entrance and headcount in a single post.</p>
+          <dl id="demo-fields"><div><dt>Role</dt><dd>Café floor support</dd></div><div><dt>Time</dt><dd>16:00–20:00</dd></div><div><dt>Worksite</dt><dd>Amman · Entrance A</dd></div></dl>
+        </article>
+      </div>
+    </section>
+    <section class="section wrap next" aria-labelledby="pilot">
+      <div><p class="kicker" data-t="pilotK">THE STARTING POINT</p><h2 id="pilot" data-t="pilotTitle">Start with one site and one role.</h2><p data-t="pilotBody">Start with roles a business can explain in a short briefing: café floor support, event check-in or retail stock support. Expand only after the workflow works on-site.</p></div>
+      <a class="cta cta-dark" href="#demo" data-t="again">Explore the walkthrough</a>
+    </section>
+  </main>
+  <footer class="wrap foot"><span class="brand"><img src="shiftly-icon.png" width="27" height="27" alt="">Shiftly<span>.</span></span><p data-t="foot">Flexible work, built for Jordan.</p><a href="#main" data-t="back">Back to top</a></footer>
+</body>
+</html>
